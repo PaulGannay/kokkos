@@ -11,6 +11,7 @@ import kokkos.core;
 #endif
 
 #include <TestDefaultDeviceType_Category.hpp>
+#include "../TestLogger.hpp"
 
 namespace Test {
 

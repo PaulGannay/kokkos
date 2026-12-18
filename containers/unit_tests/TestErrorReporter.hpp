@@ -59,11 +59,10 @@ struct ErrorReporterDriverBase {
   }
 
   void check_expectations(int reporter_capacity, int test_size) {
-    using namespace std;
     int num_reported = m_errorReporter.size();
     int num_attempts = m_errorReporter.insertion_attempts();
 
-    int expected_size = min(reporter_capacity, test_size / 2);
+    int expected_size = std::min(reporter_capacity, test_size / 2);
     EXPECT_EQ(expected_size, num_reported);
     EXPECT_EQ(test_size / 2, num_attempts);
 

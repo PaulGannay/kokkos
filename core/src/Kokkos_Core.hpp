@@ -58,6 +58,7 @@
 #include <impl/Kokkos_ScopeGuard.hpp>
 #include <impl/Kokkos_PartitionSpace.hpp>
 #include <impl/Kokkos_CStyleMemoryManagement.hpp>
+#include <impl/Kokkos_Logger.hpp>
 
 //----------------------------------------------------------------------------
 //----------------------------------------------------------------------------

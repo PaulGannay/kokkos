@@ -12,7 +12,6 @@ export {
   namespace Experimental {
   using ::Kokkos::Experimental::ErrorReport;
   using ::Kokkos::Experimental::ErrorReporter;
-  using ::Kokkos::Experimental::Logger;
   }  // namespace Experimental
   }  // namespace Kokkos
 }
